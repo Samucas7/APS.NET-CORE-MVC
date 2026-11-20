@@ -2,3 +2,9 @@
 
 # docker
 docker compose up -d
+
+# correr aplicação
+
+dotnet run
+
+dotnet watch run
