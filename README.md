@@ -8,3 +8,11 @@ docker compose up -d
 dotnet run
 
 dotnet watch run
+
+
+
+
+
+
+dotnet ef migrations add CriarTabelaDepartment
+dotnet ef database update
