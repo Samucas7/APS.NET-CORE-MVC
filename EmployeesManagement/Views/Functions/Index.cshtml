@@ -1,0 +1,32 @@
+@model List<EmployeesManagement.Models.Function>
+@{
+    ViewData["Title"] = "Funcoes";
+}
+
+<h1>Lista de Funcoes</h1>
+<a asp-action="Create" class="btn btn-success mb-3">+ Nova Funcao</a>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Cargo</th>
+            <th>Activo</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var funcao in Model)
+        {
+            <tr>
+                <td>@funcao.Cargo</td>
+                <td>@funcao.Activo</td>
+                <td>
+
+                    <a asp-action="Edit" asp-route-id="@funcao.Id" class="btn btn-sm btn-outline-primary">Editar</a>
+
+                    <a asp-action="Delete" asp-route-id="@funcao.Id" class="btn btn-sm btn-outline-danger">Eliminar</a>
+
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
