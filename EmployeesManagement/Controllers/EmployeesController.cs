@@ -15,10 +15,7 @@ namespace EmployeesManagement.Controllers
             _context = context;
         }
 
-        // public IActionResult Index()
-        // {
-        //     return View();
-        // }
+
 
         public async Task<IActionResult> Index()
         {
@@ -26,8 +23,6 @@ namespace EmployeesManagement.Controllers
             var listaEmpregados = await _context.Employees.OrderBy(e => e.Nome).ToListAsync();
             return View(listaEmpregados);
         }
-
-
 
 
         
@@ -87,9 +82,12 @@ namespace EmployeesManagement.Controllers
             return View(empregado);
         }
 
+
+
+
+
+
         
-
-
 
         // GET: /Employees/Delete/5
         public async Task<IActionResult> Delete(int? id)
@@ -99,6 +97,7 @@ namespace EmployeesManagement.Controllers
             if (empregado == null) return NotFound();
             return View(empregado);
         }
+
         // POST: /Employees/Delete/5
         [HttpPost, ActionName("Delete")]
         [ValidateAntiForgeryToken]

@@ -5,12 +5,11 @@ docker compose up -d
 
 # correr aplicação
 
+cd EmployeesManagement/
+
 dotnet run
 
 dotnet watch run
-
-
-
 
 
 
